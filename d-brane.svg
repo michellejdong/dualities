@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="48" height="48" fill="none">
+  <title>D-brane with both ends of an open string attached</title>
+  <style>@media (prefers-color-scheme:dark){.string-border{stroke:#141a2a}.string-core{stroke:#49dfca}}</style>
+  <defs>
+    <linearGradient id="braneSurface" x1="10" y1="25" x2="48" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a78bfa"/><stop offset=".55" stop-color="#7551e3"/><stop offset="1" stop-color="#4932bb"/>
+    </linearGradient>
+  </defs>
+  <path d="M2 33Q22 35 46 21Q52 38 62 46Q38 61 17 58Q6 47 2 33Z" fill="url(#braneSurface)" stroke="#7350dc" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M12.3 33Q16.5 47 27.7 58 M23.3 30.9Q28 46 39 55.8 M34.4 26.9Q40 43 50 51.8 M5.3 41.3Q25 43.5 50.4 31 M10.5 50.1Q31 52 55.7 39.5" stroke="white" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M41 12C37 0 15 2 16 15C17 30 42 19 44 37" class="string-border" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <path d="M41 12C37 0 15 2 16 15C17 30 42 19 44 37" class="string-core" stroke="#008a82" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M19 44C17 25 46 29 41 12" class="string-border" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <path d="M19 44C17 25 46 29 41 12C37 0 15 2 16 15" class="string-core" stroke="#008a82" stroke-width="4.8" stroke-linecap="round"/>
+  <g fill="#063d53" stroke="white" stroke-width="2.3">
+    <circle cx="19" cy="44" r="4.4"/><circle cx="44" cy="37" r="4.4"/>
+  </g>
+</svg>
